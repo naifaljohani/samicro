@@ -1,0 +1,3 @@
+# DipTrace auto-backups and lock files
+*.dipb[0-9]*
+~*~
