@@ -30,7 +30,4 @@ Open both with DipTrace (Schematic Capture and PCB Layout respectively).
 
 Copyright Naif Aljohani.
 
-This design is open-source hardware, released under the [CERN Open Hardware Licence Version 2 – Permissive](LICENSE) (CERN-OHL-P v2).
-You may use, copy, modify, make and distribute it, including in commercial products, as long as you keep the copyright and license notices and mark any changes you make.
-
-SPDX-License-Identifier: CERN-OHL-P-2.0
+Licensed under [CERN-OHL-P-2.0](LICENSE).
