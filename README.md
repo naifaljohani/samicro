@@ -25,3 +25,12 @@ Open both with DipTrace (Schematic Capture and PCB Layout respectively).
 
 - The design uses a few custom DipTrace libraries (capacitive sense pad, 3.3 V regulator, USB connector, N-channel MOSFET). These parts are stored inside the design files, so they open without the original library files.
 - DipTrace's automatic backup files (`*.dipb*`) are excluded by `.gitignore`.
+
+## License
+
+Copyright Naif Aljohani.
+
+This design is open-source hardware, released under the [CERN Open Hardware Licence Version 2 – Permissive](LICENSE) (CERN-OHL-P v2).
+You may use, copy, modify, make and distribute it, including in commercial products, as long as you keep the copyright and license notices and mark any changes you make.
+
+SPDX-License-Identifier: CERN-OHL-P-2.0
