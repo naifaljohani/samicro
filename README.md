@@ -2,6 +2,8 @@
 
 Schematic and PCB layout for **Smicro (version 3)**, a USB development board built around the Microchip **PIC18F4550** microcontroller. Designed in [DipTrace](https://diptrace.com/).
 
+The board is made for exploring the features of the PIC18 family, including its built-in USB.
+
 ![3D render of the SAmicro board](images/samicro-3d.png)
 
 ## Files
