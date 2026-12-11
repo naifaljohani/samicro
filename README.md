@@ -18,7 +18,7 @@ Open both with DipTrace (Schematic Capture and PCB Layout respectively).
 ## Main components
 
 - **MCU:** PIC18F4550, TQFP-44 package, with a 20 MHz HC-49/U crystal
-- **USB:** USB 2.0 connector wired to the PIC's built-in USB (D+/D−), with varistor ESD protection
+- **USB:** USB 2.0 connector wired to the PIC's built-in USB (D+/D−), with optional varistor ESD protection
 - **Power:** DC barrel jack and 2-pin screw terminal input, 1N5819 Schottky diode, NCP1117 5 V and 3.3 V LDO regulators
 - **User I/O:** tactile push buttons, an 8-position DIP switch, LEDs, a potentiometer and capacitive touch pads
 - **Display:** header for a 16×2 character LCD
