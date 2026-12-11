@@ -4,7 +4,7 @@ Schematic and PCB layout for **Smicro (version 3)**, a USB development board bui
 
 The board is made for exploring the features of the PIC18 family, including its built-in USB.
 
-<img src="images/samicro-3d.png" alt="3D render of the SAmicro board" width="400">
+<img src="images/samicro-3d.png" alt="3D render of the SAmicro board" width="400"> <img src="images/samicro-pcbs.jpg" alt="Manufactured SAmicro PCBs, one assembled and one bare" width="280">
 
 ## Files
 
